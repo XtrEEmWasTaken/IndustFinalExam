@@ -1,0 +1,17 @@
+Question 1 - remake model
+
+What was done?
+ - replicated the model with the measurements using the create cube function along with the extrude, hole and fillet.
+
+Question 3 - Ice Climber Custom controller
+
+What was done? 
+ - made 2 identical controllers one blue and the other pink (no pink in fusion so its color is default) they both have 4 directional movement buttons (up, down, left, right) and a single interaction button to swing the wooden mallet. additionally it would have a vibration to it when you hit the interaction button. it also have 5 LEDs to represent the 40 second timer with each LED turning off after a time has past (first led turns of at 30 followed by 20, 15, 10, and 5). The shape of the controller is suppose to be simple to hold and matches the retro style game by being a simple sleek controller with minimal buttons as well as being easy to hold.
+
+How it was done?
+ - Made a rectangle 25,75 then cut out the bottom leaving 2 strips on the sides to use as grips to hold the controller. then used the fillet tool to smooth out all the edges and to curve the grips. added 4 arrow shaped buttons using the create cube function followed by the chamber tool to make the points of the arrow. used the hole tool to add slots for the LEDs and the create cylinder tool to make the last button. and as i finishing touch to remove sharp edges on the buttons for comfort i smooth them out using the chamber tool.
+
+
+Technical difficulties - Fusion
+
+unsure if the PDF Files work due to them not downloading when pressing the download button in the browser when the pdf file is open. on my laptop the pdf files downloaded from fusion don't register as pdf files but as a browser documents.
